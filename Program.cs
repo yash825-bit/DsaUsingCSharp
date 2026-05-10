@@ -1,2 +1,4 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿using DSA_usingCSharp.Arrays;
+
+ReverseArray obj = new();
+obj.Solve();
